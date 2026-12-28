@@ -5,23 +5,24 @@
 <title>Privacy policy · Magellanica Sync</title>
 <style>body{max-width:40rem;margin:0 auto;padding:2rem 1rem;font:17px/1.55 system-ui,sans-serif}a{color:#c026d3}@media(prefers-color-scheme:dark){body{background:#151515;color:#eee}}</style>
 <h1>Magellanica Sync: privacy policy</h1>
-<p>Last updated: 13 December 2026. This policy covers Magellanica Sync for iPhone and for Android.</p>
+<p>Last updated: 28 December 2026. This policy covers Magellanica Sync for iPhone and for Android.</p>
 <p>The developer of Magellanica Sync receives nothing from the app: no photos, no account, no statistics, no identifiers. The Android app shows ads, and Google's advertising software collects some data for them, as described below.</p>
 
 <h2>Your photos and videos</h2>
 <p>They go from your phone to the storage you set up: a Magellanica Photos server, a WebDAV server or an S3 bucket. They are sent over an encrypted connection (HTTPS), as the original files, with everything recorded in them, which may include the place where they were taken. The storage also receives their names and dates and your login; a Magellanica server receives the name and system version of your phone when you connect it.</p>
-<p>Whoever runs the storage decides what happens there. The app deletes none of your files there; it only discards or replaces unfinished copies of its own uploads. To delete your files or your account, use the storage or ask the person who runs it. A connected phone can be disconnected in your Magellanica profile, and removing the server in the app disconnects it too. A phone that does not contact the server for 90 days is disconnected by the server; the app warns you before that.</p>
+<p>Whoever runs the storage decides what happens there. On its own the app deletes none of your files there; it only discards or replaces unfinished copies of its own uploads. In the library of a Magellanica server you can change favorites, tags and albums, and move a photo or video to the server's trash; this happens only when you do it. To delete your files or your account, use the storage or ask the person who runs it. A connected phone can be disconnected in your Magellanica profile, and removing the server in the app disconnects it too. A phone that does not contact the server for 90 days is disconnected by the server; the app warns you before that.</p>
 
 <h2>What stays on the phone</h2>
 <ul>
 <li>Passwords, keys and tokens, in the iOS Keychain or encrypted with the Android Keystore. Removing a storage in the app deletes its password. Remove your storages before deleting the app on an iPhone, as iOS may keep Keychain items.</li>
+<li>If your server needs certificates: the fingerprint of a server certificate you chose to trust. A client certificate you import on an iPhone is kept in the Keychain with its private key; remove it in a storage's settings, or remove the last storage that used it. On Android the certificate and its key stay with the system, and the app only remembers which one you chose.</li>
 <li>Your settings and the list of what has been sent, until you delete the app.</li>
 <li>Small previews of up to 600 recent photos, also of ones you have since deleted from the phone.</li>
 <li>Copies of files waiting to be sent, removed after sending.</li>
 <li>If you browse a Magellanica library: up to 300 MB of cached pictures from your library, which the system may clear at any time.</li>
 <li>A log of about 1 MB at most, with file names and server addresses. It leaves the phone only if you share it yourself.</li>
 </ul>
-<p>Deleting the app removes these files. On an iPhone they may also be part of your device backup.</p>
+<p>Deleting the app removes these files. On an iPhone your settings and the list of what has been sent may also be part of your device backup.</p>
 
 <h2>Permissions</h2>
 <p>Photos and videos: to back them up and, when you ask to free up space, to remove them from the phone. Places in photos (Android): so the originals are copied complete. Camera (iPhone): to scan a pairing QR code; on Android the scanner of Google Play services does it. Local network: to reach a server at home. Notifications: to tell you about a backup.</p>
